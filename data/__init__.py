@@ -1,0 +1,3 @@
+from data.faqs import COLLEGE_INFO, FAQS, SUGGESTED_QUESTIONS
+
+__all__ = ["COLLEGE_INFO", "FAQS", "SUGGESTED_QUESTIONS"]
